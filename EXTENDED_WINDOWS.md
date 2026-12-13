@@ -47,3 +47,7 @@ The disk coordinate g(v) = (v−1)/(v+1) obeys g(v)² = (v+1/v−2)/(v+1/v+2). T
 The first script pins the archive digest, tests gap and direction controls, and compares every field with the [receipt](data/extended_windows.json). Without the flag it prints the computed receipt. The second groups consecutive charges independently, converts decimal energies to integers and compares directly against powers in ℤ[√2]. It checks counts by length, crossing identities, width categories, straddles and overall repeat counts. Both use only the standard library and the same archive. Agreement checks the arithmetic, with no independent measurement implied.
 
 AI assistance was used to write and run these checks. See [provenance](PROVENANCE.md) for the original archive.
+
+## Independent source lookup
+
+Run `python3 scripts/check_v29.py` to read the 19 MB [VOTKP 2.9 deposit](https://doi.org/10.5281/zenodo.23340757) directly, or supply the downloaded code ZIP as the only argument. This checks the archive and CSV hashes before matching each (Z, q) key once. All 5,847 entries agree exactly on energy, width including blanks, grade and NIST reference keys. The source is the October snapshot distributed through Mendeleev 1.3.0. Agreement establishes lineage within this snapshot. It supplies no new experimental replication.
