@@ -27,6 +27,7 @@ Jeromie Beasley
 | Check where every file came from | [`PROVENANCE.md`](PROVENANCE.md) |
 | See the statements that must be rejected | [`FalseControls/`](FalseControls/) |
 | Read the loop-wall layer | [`LoopWall.lean`](LoopWall.lean) |
+| Replay the extended ionization windows and width tests | [EXTENDED_WINDOWS.md](EXTENDED_WINDOWS.md) |
 | Read the bridge from phase motion to the potential | [`BRIDGE.md`](BRIDGE.md) |
 
 ## What the library contains
